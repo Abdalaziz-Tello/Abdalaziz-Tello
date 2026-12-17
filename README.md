@@ -6,7 +6,7 @@ Software engineer and product-minded technology leader. I build mobile and backe
 
 ### Technology
 
-I build in Flutter and Dart, and in NestJS, FastAPI and Laravel. The clearest example of the open work is [`resilient_ai_stream`](https://pub.dev/packages/resilient_ai_stream): a dependency-free Dart engine that turns Claude, OpenAI and custom RAG SSE streams into sealed UI states, and decodes UTF-8 across network chunk boundaries so Arabic and CJK never break mid-character.
+I build in Flutter and Dart, and in NestJS, FastAPI . The clearest example of the open work is [`resilient_ai_stream`](https://pub.dev/packages/resilient_ai_stream): a dependency-free Dart engine that turns Claude, OpenAI and custom RAG SSE streams into sealed UI states, and decodes UTF-8 across network chunk boundaries so Arabic and CJK never break mid-character.
 
 ### Learning
 
